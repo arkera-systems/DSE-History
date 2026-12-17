@@ -2,13 +2,14 @@
 """Random recall drill from 02_knowledge/fact_sheet.csv
 
 Usage:
-    python tools/quiz.py 20                 # 20 random items
+    python tools/quiz.py 20                 # 20 random items (batch 1 by default)
     python tools/quiz.py 15 --group Germany # only items tagged 'Germany'
     python tools/quiz.py --topic appeasement
     python tools/quiz.py 10 --preview       # show which items you'll be asked
+    python tools/quiz.py 20 --batch batch2  # quiz from another batch's fact sheet
 
-Results go to 05_recall/quiz_results.md; missed items are appended to
-05_recall/weak_list.md so the next session can target them.
+Results go to <batch>/05_recall/quiz_results.md; missed items are appended to
+<batch>/05_recall/weak_list.md so the next session can target them.
 """
 
 import argparse
@@ -19,9 +20,11 @@ import random
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CSV = os.path.join(ROOT, "02_knowledge", "fact_sheet.csv")
-RESULTS = os.path.join(ROOT, "05_recall", "quiz_results.md")
-WEAK = os.path.join(ROOT, "05_recall", "weak_list.md")
+DEFAULT_BATCH = "batch1_war_and_peace"
+BATCH = os.environ.get("HKDSE_BATCH", DEFAULT_BATCH)
+CSV = os.path.join(ROOT, BATCH, "02_knowledge", "fact_sheet.csv")
+RESULTS = os.path.join(ROOT, BATCH, "05_recall", "quiz_results.md")
+WEAK = os.path.join(ROOT, BATCH, "05_recall", "weak_list.md")
 
 
 def load():
@@ -43,7 +46,17 @@ def main():
     ap.add_argument("--topic", help="free-text filter across item + answer")
     ap.add_argument("--preview", action="store_true")
     ap.add_argument("--seed", type=int, help="repeat the same set of questions")
+    ap.add_argument(
+        "--batch",
+        default=BATCH,
+        help="which batch folder to quiz from (default: %s)" % DEFAULT_BATCH,
+    )
     args = ap.parse_args()
+
+    global CSV, RESULTS, WEAK
+    CSV = os.path.join(ROOT, args.batch, "02_knowledge", "fact_sheet.csv")
+    RESULTS = os.path.join(ROOT, args.batch, "05_recall", "quiz_results.md")
+    WEAK = os.path.join(ROOT, args.batch, "05_recall", "weak_list.md")
 
     rows = load()
     if args.group:

@@ -1,0 +1,11 @@
+[cn1] pdf: .unsloth_attachments/18677f103e5c/Part 1- Modernization and Transformation of China.pdf
+[cn1] pages: 73
+[cn2] pdf: .unsloth_attachments/5980ed4d1bbf/Part 2_China_Maoist Period .pdf
+[cn2] pages: 94
+[hk1] pdf: .unsloth_attachments/848d7f7e6580/Student Modernization and Transformation of Hong Kong_socio-economic_note do.pdf
+[hk1] pages: 47
+[hk2] pdf: .unsloth_attachments/e6392834274f/Student v HK- Modernization and Transformation of Hong Kong_political_note d.pdf
+[hk2] pages: 71
+[jp] pdf: .unsloth_attachments/9d76197d0e28/Japan notes .pdf
+[jp] pages: 112
+STAGE_A_HARVEST_DONE

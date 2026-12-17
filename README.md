@@ -63,6 +63,8 @@ or
 
 ```
 README.md                          ← you are here
+BUILD_PROCESS.md                   ← how everything in this folder was built (reusable playbook)
+HKDSE_WWII_Revision.html           ← single-file revision page — open in any browser, works offline
 00_plan/sprint_schedule.md
 00_plan/progress_tracker.csv
 00_plan/session_log.md

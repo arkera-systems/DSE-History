@@ -4,12 +4,19 @@
 Usage:
     python tools/log_session.py 3 70 4 "appeasement reasons; Munich consequences" "source drill: 1938 cartoon"
 Or run with no arguments for an interactive version.
+Pass --batch NAME to log into another batch's tracker (default: batch1_war_and_peace).
 """
 import csv, os, sys, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TRACK = os.path.join(ROOT, "00_plan", "progress_tracker.csv")
-LOG = os.path.join(ROOT, "00_plan", "session_log.md")
+DEFAULT_BATCH = "batch1_war_and_peace"
+BATCH = os.environ.get("HKDSE_BATCH", DEFAULT_BATCH)
+if "--batch" in sys.argv:  # pop --batch NAME from argv before positional parsing
+    i = sys.argv.index("--batch")
+    BATCH = sys.argv[i + 1]
+    del sys.argv[i:i + 2]
+TRACK = os.path.join(ROOT, BATCH, "00_plan", "progress_tracker.csv")
+LOG = os.path.join(ROOT, BATCH, "00_plan", "session_log.md")
 
 
 def main():
