@@ -14,7 +14,7 @@ sessions. You don't need to paste notes to me again — everything is here.
 | Folder | What's in it | Who uses it |
 |---|---|---|
 | `00_plan/` | 8-hour schedule, progress tracker, session log | You tick, I update |
-| `01_source_material/` | Your raw notes (extracted), **111 source images/cartoons**, source index | Both |
+| `01_source_material/` | Raw notes (extracted), **111 source images**, **5 contact sheets**, source index | Both |
 | `02_knowledge/` | Topic-by-topic exam-ready notes + blanks answer key + fact sheet | Both (I quiz from here) |
 | `03_practice/` | Essay bank, source drills, **model answers**, `my_work/` for your attempts | You write, I mark |
 | `04_technique/` | Timing, source-evaluation frames, answer skeletons | Both |
@@ -66,7 +66,8 @@ README.md                          ← you are here
 00_plan/sprint_schedule.md
 00_plan/progress_tracker.csv
 00_plan/session_log.md
-01_source_material/source_index.md
+01_source_material/source_index.md ← every source, what it shows, which question it feeds
+01_source_material/contact_sheets/ ← 5 browse-all thumbnails sheets
 01_source_material/images/         ← 111 cartoons/photos/maps/charts, named p##_##.jpg
 01_source_material/raw/wwii_notes_raw_text.md   ← full text of your PDF, page-tagged
 02_knowledge/00_map_of_topic.md
@@ -80,13 +81,20 @@ README.md                          ← you are here
 02_knowledge/08_postwar_settlement_and_results.md
 02_knowledge/blanks_answer_key.md
 02_knowledge/fact_sheet.csv
-03_practice/essay_bank.md
-03_practice/source_drills.md
+03_practice/essay_bank.md          ← 18 questions + the "relative importance" scoring rules
+03_practice/source_drills.md       ← 6 Paper 1 drills, timed, with model answers
+03_practice/my_work/               ← your attempts; I mark these
 04_technique/paper_structure_and_timing.md
 04_technique/source_evaluation_frames.md
 04_technique/answer_skeletons.md
-05_recall/rapid_recall_drills.md
-05_recall/self_test_questions.md
+05_recall/rapid_recall_drills.md   ← 12 drills of 5 minutes each
+05_recall/self_test_questions.md   ← 34 closed-book questions + answer pointers
+05_recall/weak_list.md              ← created/updated automatically by tools/quiz.py
+05_recall/quiz_results.md
 tools/quiz.py         ← offline random recall drill from fact_sheet.csv
 tools/log_session.py  ← append a block to progress_tracker.csv
 ```
+
+> ⚠️ **Six small errors in the original handout** (wrong "Free France", League dissolution date, Upper
+> Silesia, etc.) are listed at the bottom of `02_knowledge/blanks_answer_key.md`. Fix them in your own
+> notes — examiners mark what you write.

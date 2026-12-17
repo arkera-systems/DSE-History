@@ -1,19 +1,11 @@
 # Session Log
 
-Append one entry per session/block. Keep it to 4 lines — this is a log, not a diary.
-
-```
-## YYYY-MM-DD HH:MM — Block _
-Did:
-Recall score: _/_
-Gaps found: (comma-separated, also copied to 05_recall/weak_list.md)
-Next:
-```
+Append one entry per session or block (4 lines is plenty). `python tools/log_session.py` does this for you.
 
 ---
 
 ## 2026-12-17 — Setup
-Did: Workspace built. PDF extracted (98 pp, 92 content pages). 111 source images exported.
-Knowledge notes, blanks answer key, fact sheet, essay bank and drills generated from the notes.
+Did: Workspace built from the S4 WWII handout PDF (98 pp / 92 content pages). 111 source images exported
+and indexed. Knowledge notes, blanks answer key, 75-row fact sheet, essay bank and drills generated.
 Gaps found: n/a
 Next: Block 0 diagnostic — `python tools/quiz.py 20`
