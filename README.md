@@ -1,4 +1,4 @@
-# Harris — HKDSE History S4 · WWII Revision Sprint
+# HKDSE History S4 · WWII Revision Sprint
 
 **Topic:** Major Conflicts and the Quest for Peace in the 20th century — *Second World War (1920s–1930s focus)*
 **Sprint length:** 8 hours · **Date started:** 2026-12-17
