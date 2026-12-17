@@ -1,8 +1,9 @@
-# HKDSE History S4 · WWII Revision Sprint
+# HKDSE History S4 · Revision Workspace (two batches)
 
-**Topic:** Major Conflicts and the Quest for Peace in the 20th century — *Second World War (1920s–1930s focus)*
-**Sprint length:** 8 hours · **Date started:** 2026-12-17
-**Exam weighting:** Paper 1 data-based = **60% (2 hrs, all compulsory)** · Paper 2 essays = **40% (1 hr 30 min, answer 2 of 7)**
+**Batch 1:** Major Conflicts and the Quest for Peace — *WWII* · full kit in `batch1_war_and_peace/` · revision page `batch1_war_and_peace/HKDSE_WWII_Revision.html`
+**Batch 2:** *Modernization and Transformation of China, HK and Japan* (5 PDFs) · kit in `batch2/` · revision page **`batch2/HKDSE_Batch2_Revision.html`**
+**Exam weighting:** Paper 1 data-based = **60%** · Paper 2 essays = **40%**
+**Batch 2 target:** secure Level 2–3 in 6–8 focused hours (the page's sprint plan is built for exactly that)
 
 ---
 
@@ -13,12 +14,14 @@ sessions. You don't need to paste notes to me again — everything is here.
 
 | Folder | What's in it | Who uses it |
 |---|---|---|
-| `00_plan/` | 8-hour schedule, progress tracker, session log | You tick, I update |
-| `01_source_material/` | Raw notes (extracted), **111 source images**, **5 contact sheets**, source index | Both |
-| `02_knowledge/` | Topic-by-topic exam-ready notes + blanks answer key + fact sheet | Both (I quiz from here) |
-| `03_practice/` | Essay bank, source drills, **model answers**, `my_work/` for your attempts | You write, I mark |
-| `04_technique/` | Timing, source-evaluation frames, answer skeletons | Both |
-| `05_recall/` | Rapid-recall drills, self-test bank, quiz results | You test, I record |
+Each batch folder holds the same anatomy:
+
+| Folder | What's in it | Who uses it |
+|---|---|---|
+| `00_plan/` | schedule, session log | You tick, I update |
+| `01_source_material/` | Raw notes (extracted, page-tagged), source images, contact sheets, source index | Both |
+| `02_knowledge/` · `03_practice/` · `04_technique/` · `05_recall/` | Topic notes, drills, technique, recall | Both (growing per batch) |
+| `HKDSE_*_Revision.html` | **Single-file revision page — open in any browser, works offline** | You |
 
 **Ground rules for our sessions**
 
@@ -30,22 +33,19 @@ sessions. You don't need to paste notes to me again — everything is here.
 
 ---
 
-## The 8-hour sprint at a glance
+## Batch 2 · the 7-hour sprint at a glance
 
-| # | Time (relative) | Focus | Output |
-|---|---|---|---|
-| 0 | 0:00–0:25 | Baseline diagnostic (I quiz you cold) | weak list |
-| 1 | 0:25–2:00 | Rise of totalitarianism: Italy + Germany | `02_knowledge/01–03` + blanks self-test |
-| — | 2:00–2:25 | Break | — |
-| 2 | 2:25–3:50 | Failure of collective security + Depression + US isolationism | `02_knowledge/04–05` |
-| — | 3:50–4:15 | Break | — |
-| 3 | 4:15–5:25 | Appeasement + outbreak + war course + settlements | `02_knowledge/06–08` + fact sheet timed recall |
-| — | 5:25–5:50 | Break | — |
-| 4 | 5:50–7:10 | **Paper 1 data-based drills (60% of marks!)** — cartoons & sources | 3 drills in `03_practice/` |
-| — | 7:10–7:30 | Break | — |
-| 5 | 7:30–8:00 | **Paper 2 timed essays** + final gap sweep | 2 outlines/mini-essays + next-day plan |
+(Lives at the top of `batch2/HKDSE_Batch2_Revision.html`, with checkpoints per block.)
 
-Full timings, scripts and "what to do if you only have 4 hours" version: `00_plan/sprint_schedule.md`
+| Hours | Focus |
+|---|---|
+| 0:00–1:30 | China I: Late Qing Reform → 1911 Revolution → Nanjing decade |
+| 1:30–2:45 | China II: 1949 founding → FYP → Great Leap → Cultural Revolution → 1978 |
+| 2:45–4:00 | Japan: Meiji → Taisho democracy → militarism → occupation → miracle |
+| 4:15–5:30 | HK: entrepot → industrial takeoff → 1970s crisis → services → politics to 1997 |
+| 5:30–6:15 | Sources: 27 gallery cards, view + can't-prove aloud |
+| 6:15–7:00 | 12-question quiz + flashcards (miss → re-read one block) |
+| 7:00–8:00 | One full essay paragraph per book + checklist |
 
 ---
 
@@ -59,42 +59,25 @@ or
 
 ---
 
-## File map (created by the setup run)
+## File map
 
 ```
-README.md                          ← you are here
-BUILD_PROCESS.md                   ← how everything in this folder was built (reusable playbook)
-HKDSE_WWII_Revision.html           ← single-file revision page — open in any browser, works offline
-00_plan/sprint_schedule.md
-00_plan/progress_tracker.csv
-00_plan/session_log.md
-01_source_material/source_index.md ← every source, what it shows, which question it feeds
-01_source_material/contact_sheets/ ← 5 browse-all thumbnails sheets
-01_source_material/images/         ← 111 cartoons/photos/maps/charts, named p##_##.jpg
-01_source_material/raw/wwii_notes_raw_text.md   ← full text of your PDF, page-tagged
-02_knowledge/00_map_of_topic.md
-02_knowledge/01_rise_of_totalitarianism.md
-02_knowledge/02_fascist_italy.md
-02_knowledge/03_nazi_germany.md
-02_knowledge/04_collective_security_failure.md
-02_knowledge/05_great_depression_and_us.md
-02_knowledge/06_appeasement_policy.md
-02_knowledge/07_wwii_outbreak_and_course.md
-02_knowledge/08_postwar_settlement_and_results.md
-02_knowledge/blanks_answer_key.md
-02_knowledge/fact_sheet.csv
-03_practice/essay_bank.md          ← 18 questions + the "relative importance" scoring rules
-03_practice/source_drills.md       ← 6 Paper 1 drills, timed, with model answers
-03_practice/my_work/               ← your attempts; I mark these
-04_technique/paper_structure_and_timing.md
-04_technique/source_evaluation_frames.md
-04_technique/answer_skeletons.md
-05_recall/rapid_recall_drills.md   ← 12 drills of 5 minutes each
-05_recall/self_test_questions.md   ← 34 closed-book questions + answer pointers
-05_recall/weak_list.md              ← created/updated automatically by tools/quiz.py
-05_recall/quiz_results.md
-tools/quiz.py         ← offline random recall drill from fact_sheet.csv
-tools/log_session.py  ← append a block to progress_tracker.csv
+README.md                              ← you are here
+BUILD_PROCESS.md                       ← how everything was built (reusable playbook)
+DESIGN.md                              ← design spec (input, untouched)
+batch1_war_and_peace/
+  HKDSE_WWII_Revision.html             ← Batch 1 page (offline-ready)
+  00_plan/ … 05_recall/ …              ← full WWII kit (111 images, 5 sheets, index, drills)
+batch2/
+  HKDSE_Batch2_Revision.html           ← ★ Batch 2 page — open this one (offline-ready)
+  00_plan/session_log.md               ← build log
+  01_source_material/
+    source_index.md                    ← 350 curated entries + full inventory of all 407 images
+    contact_sheets/{cn1,cn2,hk1,hk2,jp}.jpg
+    images/                            ← 407 images, named {prefix}_p{pdfpage}_img{n}.jpg
+    raw/{cn1,cn2,hk1,hk2,jp}_raw_text.md ← page-tagged PDF text
+  02_knowledge/ 03_practice/ 04_technique/ 05_recall/   ← (growing — page is the fast path for now)
+tools/
 ```
 
 > ⚠️ **Six small errors in the original handout** (wrong "Free France", League dissolution date, Upper
